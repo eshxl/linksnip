@@ -1,0 +1,13 @@
+{
+  "name": "linksnip",
+  "version": "1.0.0",
+  "description": "Smart Link Shortener — Cloudflare Workers (Cloud Computing Assignment)",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

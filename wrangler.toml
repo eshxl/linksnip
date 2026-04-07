@@ -1,0 +1,20 @@
+# ============================================================
+#  wrangler.toml — Cloudflare Workers Configuration File
+#  This file tells Cloudflare how to deploy your Worker.
+# ============================================================
+
+name = "linksnip"                    # Your Worker's name (shows in dashboard)
+main = "src/index.js"               # Entry point - where your code is
+compatibility_date = "2024-11-01"   # Tells Workers which APIs to use
+
+# ── KV Namespace binding ─────────────────────────────────────
+# This connects your Worker to Cloudflare KV storage.
+# IMPORTANT: After you create a KV namespace (Step 6 below),
+# replace the id values below with your actual IDs.
+# ─────────────────────────────────────────────────────────────
+
+[[kv_namespaces]]
+binding = "LINKS_KV"               # Name used in your code as env.LINKS_KV
+id = "569bcf7a93c449b1989de73f80d4aa1a" 
+
+# For local dev, uses a separate KV namespace so you don't mess up prod data
